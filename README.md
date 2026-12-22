@@ -1,2 +1,3 @@
-# new-angry-birds-genx
-made by d3fau1t (exStudio)
+# disclaimer
+this is non-commercial (fan-made) project.
+it doesnt affiliated with original developer
